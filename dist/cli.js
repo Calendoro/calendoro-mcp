@@ -70,7 +70,7 @@ function assertSafeApiUrl(apiUrl) {
 }
 // packages/mcp/src/cli.ts
 var apiKey = process.env["CALENDORO_API_KEY"];
-var apiUrl = process.env["CALENDORO_API_URL"] ?? "https://api.calendoro.app";
+var apiUrl = process.env["CALENDORO_API_URL"] ?? "https://api.calendoro.com";
 if (!apiKey) {
 	process.stderr.write("calendoro-mcp needs CALENDORO_API_KEY: an API key from Settings > API keys. Set CALENDORO_API_URL too if you host Calendoro yourself.\n");
 	process.exit(1);

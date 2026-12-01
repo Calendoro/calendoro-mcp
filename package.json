@@ -1,6 +1,6 @@
 {
   "name": "@calendoro/mcp",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Use Calendoro from Claude, Cursor, VS Code, Windsurf and other MCP clients with an API key.",
   "license": "MIT",
   "repository": {
